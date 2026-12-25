@@ -1,0 +1,44 @@
+{
+  "vogel": {
+    "id": "vogel",
+    "kapitel": 1,
+    "titel": "Die zwei Vögel",
+    "quelle": "Muṇḍaka-Upanishad 3.1.1, derselbe Vers schon in Rigveda 1.164.20",
+    "devanagari": "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते । तयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति ॥",
+    "iast": "dvā suparṇā sayujā sakhāyā samānaṃ vṛkṣaṃ pariṣasvajāte | tayor anyaḥ pippalaṃ svādv atty anaśnann anyo abhicākaśīti ||",
+    "deutsch": "Zwei Vögel, schön gefiedert, einander verbunden, Gefährten, halten denselben Baum umfangen. Der eine isst die süße Frucht. Der andere isst nicht und schaut.",
+    "frage": "Welcher Vogel bist du, und wann?",
+    "rueckfragen": [
+      "Erzähl mir von einem Augenblick, in dem du gegessen hast. Und wer hat zugeschaut?",
+      "Sag es so, wie du es einem Freund am Küchentisch sagen würdest."
+    ],
+    "hintergrund": "Der Vers steht in einem Rätsellied des Rigveda und wieder in der Muṇḍaka-Upanishad. Dort geht es weiter: Einer sitzt niedergedrückt auf dem Baum und trauert; als er den anderen erblickt, weicht sein Kummer (3.1.2). Der Kommentator Sāyaṇa deutet die Vögel als Einzelseele und höchstes Selbst. Man kann in ihnen auch zwei Weisen sehen, da zu sein: mittendrin handeln und wach zuschauen. Der Vers sagt nicht, welcher Vogel der bessere ist, und nennt beide Gefährten. Keine Deutung ist die einzig richtige.",
+    "belege": [
+      {"was": "Rigveda 1.164.20, IAST mit Akzenten (Ausgabe Aufrecht)", "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm"},
+      {"was": "Rigveda 1.164 in Devanagari mit Sāyaṇas Kommentar", "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.१६४"},
+      {"was": "Muṇḍaka-Upanishad, Devanagari", "url": "https://sa.wikisource.org/wiki/मुण्डकोपनिषद्"},
+      {"was": "Muṇḍaka 3.1.1, Devanagari und IAST", "url": "https://www.wisdomlib.org/hinduism/book/mundaka-upanishad-shankara-bhashya/d/doc145122.html"}
+    ],
+    "anmerkung": "Geprüft am 23.12.2026; Wortlaut in allen vier Quellen gleich (Rigveda getrennt geschrieben: pari ṣasvajāte, abhi cākaśīti). IAST hier mit Worttrennung. Bei GRETIL war keine eigene Muṇḍaka-Datei auffindbar. Deutsche Fassung: eigene Übersetzung."
+  },
+  "herz": {
+    "id": "herz",
+    "kapitel": 1,
+    "titel": "Der Raum im Herzen",
+    "quelle": "Chāndogya-Upanishad 8.1.1 und 8.1.3",
+    "devanagari": "अथ यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म दहरोऽस्मिन्नन्तराकाशस्तस्मिन्यदन्तस्तदन्वेष्टव्यं तद्वाव विजिज्ञासितव्यमिति ॥ … यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाश उभे अस्मिन्द्यावापृथिवी अन्तरेव समाहिते उभावग्निश्च वायुश्च सूर्याचन्द्रमसावुभौ विद्युन्नक्षत्राणि यच्चास्येहास्ति यच्च नास्ति सर्वं तदस्मिन्समाहितमिति ॥",
+    "iast": "atha yad idam asmin brahmapure daharaṃ puṇḍarīkaṃ veśma daharo 'sminn antarākāśaḥ | tasmin yad antas tad anveṣṭavyaṃ tad vāva vijijñāsitavyam iti || … yāvān vā ayam ākāśas tāvān eṣo 'ntarhṛdaya ākāśaḥ | ubhe 'smin dyāvāpṛthivī antar eva samāhite | ubhāv agniś ca vāyuś ca sūryācandramasāv ubhau vidyun nakṣatrāṇi | yac cāsyehāsti yac ca nāsti sarvaṃ tad asmin samāhitam iti ||",
+    "deutsch": "Hier in der Stadt des Brahman steht ein Haus, klein, eine Lotosblüte, und darin ist ein kleiner Raum. Was in ihm ist, das soll man suchen, das soll man verstehen wollen. … So weit wie der Raum dort draußen ist der Raum innen im Herzen. Himmel und Erde sind beide darin geborgen, Feuer und Wind, Sonne und Mond, Blitz und Sterne. Was einer hier hat und was er nicht hat: Alles ist darin geborgen.",
+    "frage": "Wenn in dir so viel Raum ist wie unter dem ganzen Himmel: Was findest du darin?",
+    "rueckfragen": [
+      "Mach die Augen einen Atemzug lang zu. Was war da?",
+      "Und was hat dort Platz, das draußen keinen findet?"
+    ],
+    "hintergrund": "Die Stadt des Brahman wird überlieferter Deutung nach als der Körper verstanden, die Lotosblüte als das Herz. In 8.1.2 fragen die Schüler nach: Was soll in so einem kleinen Raum schon sein, das man suchen müsste? Die Antwort dreht die Größenverhältnisse um: Der kleinste Raum ist so weit wie der größte, und sogar das, was einem fehlt, ist darin. 8.1.5 sagt, dieser Raum altere nicht mit dem Körper. Ob jemand dort Ruhe, Leere, Menschen, Angst oder gar nichts findet: Der Vers verlangt kein bestimmtes Fundstück.",
+    "belege": [
+      {"was": "Chāndogya-Upanishad, Grundtext in IAST", "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/chup___u.htm"},
+      {"was": "Chāndogya 8 in Devanagari", "url": "https://sa.wikisource.org/wiki/छान्दोग्योपनिषद्/अध्यायः_८"}
+    ],
+    "anmerkung": "Geprüft am 23.12.2026. GRETIL hat in 8.1.1 den Tippfehler antarākāsaḥ; hier antarākāśaḥ nach GRETIL 8.1.2 und Wikisource. 8.1.2 (die Gegenfrage der Schüler) ist mit … ausgelassen. Deutsche Fassung: eigene Übersetzung."
+  }
+}

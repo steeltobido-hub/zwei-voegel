@@ -1,0 +1,14 @@
+{
+  "sprecher": {
+    "hueterin": {"name": "Die Hüterin", "stimme": "Gacrux", "stil": "Alte Frau mit warmer, tiefer, etwas rauer Stimme. Ruhig, nah und leise, als säße sie abends neben zwei Freunden am Feuer. Lange Pausen, schlicht, nicht feierlich, kein Pathos. Hochdeutsch."},
+    "vers": {"name": "Die Hüterin", "stimme": "Gacrux", "stil": "Alte Frau rezitiert einen Sanskrit-Vers: langsam, klar, getragen, tiefe ruhige Stimme, indische Sanskrit-Aussprache, Pause nach jeder Verszeile."},
+    "tara": {"name": "Tārā", "stimme": "Leda", "stil": "Frau um dreißig, lebhaft, neugierig, trockener Humor, zupackend. Natürliches Gespräch mit einem alten Freund, Hochdeutsch, kein Vorlesen."},
+    "arun": {"name": "Arun", "stimme": "Achird", "stil": "Mann um dreißig, bedacht, warm, leise amüsiert. Natürliches Gespräch mit einer alten Freundin, Hochdeutsch, kein Vorlesen."}
+  },
+  "hueterin": {
+    "einladung": "Setzt euch. Ich lese euch etwas vor, das älter ist als dieser Stein.",
+    "reden": "Redet in Ruhe darüber. Und dann sagt mir, was es für euch heißt.",
+    "ohneNetz": "Heute höre nicht ich euch zu, sondern ihr einander.",
+    "offen": "Der Ast wächst. Geht nur."
+  }
+}

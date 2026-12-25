@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zwei Vögel – Der Baum der Welten</title>
+<meta name="description" content="Koop-Abenteuer für zwei an einem Bildschirm">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/","rapier":"./vendor/rapier/rapier.mjs"}}</script>
+</head>
+<body>
+<canvas id="bild"></canvas>
+<div id="teiler" aria-hidden="true"></div>
+<div id="ui"></div>
+<button id="los" hidden>Beginnen</button>
+<pre id="messung" hidden></pre>
+<div id="laden" role="status">
+  <h1 id="laden-titel">Zwei Vögel</h1>
+  <p id="laden-text">Einen Moment …</p>
+  <div id="laden-balken"><div id="laden-fuell"></div></div>
+</div>
+<noscript>Dieses Spiel braucht JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

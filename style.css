@@ -1,0 +1,18 @@
+/* Grundgerüst. Bedienelemente ergänzt js/ui.js selbst. */
+:root { --safran: #ff9a3c; --indigo: #7f9cff; --papier: #f3ead8; --nacht: #0d0f16; --schrift: system-ui, "Segoe UI", "Noto Sans", sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--nacht); color: var(--papier); font: 16px/1.5 var(--schrift); }
+[hidden] { display: none !important; }
+#bild { position: fixed; inset: 0; width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+#teiler { position: fixed; z-index: 6; background: #05060a; pointer-events: none; left: calc(50% - 2px); top: 0; width: 4px; height: 100%; }
+body.split-h #teiler { left: 0; top: calc(50% - 2px); width: 100%; height: 4px; }
+body.split-one #teiler { display: none; }
+#ui { position: fixed; inset: 0; z-index: 10; pointer-events: none; }
+#laden { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; padding: 2rem; text-align: center; background: var(--nacht); }
+#laden h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 3.2rem); font-weight: 600; }
+#laden p { margin: 0 0 1rem; max-width: 34rem; }
+#laden-balken { width: min(20rem, 70vw); height: 6px; background: #2a2f3f; }
+#laden-fuell { height: 100%; width: 0; background: var(--safran); }
+#los { position: fixed; z-index: 20; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: .9rem 2.4rem; font: inherit; font-size: 1.3rem; color: var(--nacht); background: var(--safran); border: 0; cursor: pointer; }
+#los:focus-visible { outline: 3px solid var(--papier); outline-offset: 3px; }
+#messung { position: fixed; z-index: 40; left: 6px; bottom: 6px; margin: 0; padding: 4px 8px; font: 12px/1.4 ui-monospace, monospace; background: #000a; color: #cfe; pointer-events: none; }
